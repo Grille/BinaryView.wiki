@@ -17,8 +17,8 @@ This library basically provides more advanced versions of the [`System.IO.Binary
 
 ## Example Write/Read (asymmetrical)
 ```cs
-using GGL.IO;
-using GGL.IO.Compression;
+using Grille.IO;
+using Grille.IO.Compression;
 ```
 Write
 
