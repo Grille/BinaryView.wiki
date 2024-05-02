@@ -1,4 +1,4 @@
-## StreamStack
+## StreamStack / Stream-Ownership
 Stack of [Streams](https://learn.microsoft.com/de-de/dotnet/api/system.io.stream)<br>
 On Dispose all streams are popped in order, and these the StreamStack takes ownership of are disposed.
 
