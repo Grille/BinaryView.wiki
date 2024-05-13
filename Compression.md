@@ -15,7 +15,7 @@ using var bw = new BinaryViewWriter(stream);
 
 // write uncompressed
 
-// Create and push CompressionStream and pushes it onto stack.
+// Creates and CompressionStream and pushes it onto stack.
 bw.BeginCompressedSection(CompressionType.Deflate);
 
 // write compressed
