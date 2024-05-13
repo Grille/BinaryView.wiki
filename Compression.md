@@ -54,6 +54,8 @@ using (bw.BeginCompressedSection(CompressionType.Deflate))
 // write uncompressed
 ```
 ## Compress All
+Compresses/Decompresses all data after this statement.
+A length prefix is not needed.
 ### Write
 ```cs
 using var bw = new BinaryViewWriter(stream);
