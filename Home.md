@@ -1,15 +1,19 @@
-Welcome to the BinaryView wiki!
-Libary to easily write and read binary data from streams and files.
+# BinaryView wiki
+Grille.IO.BinaryView is a Libary to easily write and read binary data from streams and files.
 
 Available as a [NuGet Package](https://www.nuget.org/packages/GGL.BinaryView/).
 
-This library basically provides more advanced versions of the [`System.IO.BinaryWriter`](https://learn.microsoft.com/en-us/dotnet/api/system.io.binarywriter) and [`System.IO.BinaryReader`](https://learn.microsoft.com/en-us/dotnet/api/system.io.binaryreader) classes.
+In advance: this “documentation” is very sparse at the moment.
+I hope that most function and classes are self-explanatory enough. 
+If you have any question or problems feel free to open an issue.
 
+This library basically provides more advanced versions of the [`System.IO.BinaryWriter`](https://learn.microsoft.com/en-us/dotnet/api/system.io.binarywriter) and [`System.IO.BinaryReader`](https://learn.microsoft.com/en-us/dotnet/api/system.io.binaryreader) classes.
+And has grown over the years to accommodate my custom file format (and occasionally reverse engineering) needs.
 
 ## Features
 * Asymmetrical and Symmetrical write/read functions.
-* Simple to use string functions with encoding options.
-* Generic functions to write whole lists and (unmanaged) structs.
+* Simple to use string functions with encoding options (including C-Strings).
+* Convenient generic functions to serialize whole lists and (unmanaged) structs.
 * Easy compresion/decompresion of sections or whole stream's with GZip, Deflate, Brotli or ZLib.
 * Smart length prefixes depending on size. (42 takes 1 byte, 3000 takes 2 etc.)
 * Support for byte endianness and bit order.
